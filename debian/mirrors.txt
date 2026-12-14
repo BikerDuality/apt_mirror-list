@@ -121,7 +121,6 @@ http://mirrors.xtom.ee/debian/
 http://ftp.fi.debian.org/debian/
 http://debian.web.trex.fi/debian/
 http://mirror.5i.fi/debian/
-http://www.nic.funet.fi/debian/
 http://ftp.fr.debian.org/debian/
 http://apt.tetaneutral.net/debian/
 http://debian.apt-mirror.de/debian/
@@ -246,6 +245,7 @@ http://ftp.task.gda.pl/debian/
 http://ftp.pt.debian.org/debian/
 http://debian.uevora.pt/debian/
 http://ftp.eq.uc.pt/software/Linux/debian/
+http://mirrors.up.pt/debian/
 http://mirrors.upr.edu/debian/
 http://debian.mithril.re/debian/
 http://depot-debian.univ-reunion.fr/debian/
