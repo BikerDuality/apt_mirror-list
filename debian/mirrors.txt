@@ -133,7 +133,6 @@ http://deb-mir1.naitways.net/debian/
 http://deb.syxpi.fr/debian/
 http://ftp.ec-m.fr/debian/
 http://ftp.lip6.fr/pub/linux/distributions/debian/
-http://ftp.u-picardie.fr/debian/
 http://ftp.u-strasbg.fr/debian/
 http://miroir.univ-lorraine.fr/debian/
 http://mirror.abaclouda.net/debian/
@@ -206,6 +205,7 @@ http://debian.mirror.liquidtelecom.com/debian/
 http://ftp.kr.debian.org/debian/
 http://ftp.kaist.ac.kr/debian/
 http://ftp.lanet.kr/debian/
+http://mirror.pangkin.com/debian/
 http://mirror.siwoo.org/debian/
 http://mirror.yuki.net.uk/debian/
 http://debian.koyanet.lv/debian/
@@ -254,6 +254,7 @@ http://mirror.linux.ro/debian/
 http://mirrors.hosterion.ro/debian/
 http://mirrors.hostico.ro/debian/
 http://mirrors.nav.ro/debian/
+http://mirrors.nxthost.com/debian/
 http://mirrors.pidginhost.com/debian/
 http://ro.mirror.flokinet.net/debian/
 http://ftp.ru.debian.org/debian/
@@ -275,7 +276,6 @@ http://deb.bbxnet.sk/debian/
 http://ftp.antik.sk/debian/
 http://ftp.debian.sk/debian/
 http://debian.as3741.net/debian/
-http://debian.envisagecloud.net.za/debian/
 http://debian.saix.net/
 http://debian.grn.cat/debian/
 http://debian.redimadrid.es/debian/
@@ -325,12 +325,10 @@ http://mirror.ukrnames.com/debian/
 http://ftp.uk.debian.org/debian/
 http://debian.mirror.uk.sargasso.net/debian/
 http://free.hands.com/debian/
-http://ftp.ticklers.org/debian/
 http://mirror.cov.ukservers.com/debian/
 http://mirror.lchost.net/debian/
 http://mirror.mythic-beasts.com/debian/
 http://mirror.ox.ac.uk/debian/
-http://mirror.positive-internet.com/debian/
 http://mirrors.coreix.net/debian/
 http://mirrorservice.org/sites/ftp.debian.org/debian/
 http://mirror.uk.hyehost.net/debian/
@@ -338,7 +336,6 @@ http://mirror.vinehost.net/debian/
 http://ukdebian.mirror.anlx.net/debian/
 http://uk.mirrors.clouvider.net/debian/
 http://ftp.us.debian.org/debian/
-http://atl.mirrors.clouvider.net/debian/
 http://debian-archive.trafficmanager.net/debian/
 http://debian.cc.lehigh.edu/debian/
 http://debian.cif.rochester.edu/debian/
