@@ -55,11 +55,11 @@ http://sft.if.usp.br/ubuntu/
 http://ubuntu-archive.locaweb.com.br/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ubuntu.hostdime.org/ubuntu/
 https://ubuntu.letscloud.io/ubuntu/	arch:arm64 arch:i386 arch:amd64
-http://ubuntu.mti.mt.gov.br/	arch:amd64
+http://ubuntu.mti.mt.gov.br/
 https://mirror.telepoint.bg/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirrors.neterra.net/ubuntu/archive/	arch:arm64 arch:i386 arch:amd64
 https://mirrors.netix.net/ubuntu/archive/	arch:i386 arch:amd64
-https://ubuntu.ipacct.com/ubuntu/	arch:i386 arch:amd64 arch:arm64
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirrors.storpool.com/ubuntu/archive/	arch:arm64 arch:i386 arch:amd64
 http://ubuntu.linux-bg.org/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
 http://mirror.bg.host.ag/ubuntu/	arch:amd64
@@ -92,7 +92,7 @@ https://mirrors.tuna.tsinghua.edu.cn/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirrors.tuna.tsinghua.edu.cn/ubuntu-ports/	arch:arm64 arch:riscv64 arch:s390x arch:ppc64el arch:armhf
 https://mirror.nju.edu.cn/ubuntu/	arch:i386 arch:amd64
 https://mirror.nyist.edu.cn/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://mirror.nyist.edu.cn/ubuntu-ports/	arch:arm64 arch:riscv64 arch:s390x arch:ppc64el arch:armhf
+https://mirror.nyist.edu.cn/ubuntu-ports/	arch:arm64 arch:s390x arch:armhf arch:ppc64el
 https://mirrors.ustc.edu.cn/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirrors.aliyun.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirrors.bfsu.edu.cn/ubuntu/	arch:arm64 arch:i386 arch:amd64
@@ -112,7 +112,7 @@ http://mirrors.dgut.edu.cn/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 
 http://mirror.unimagdalena.edu.co/ubuntu/	arch:i386 arch:amd64
 http://mirrors.atlas.net.co/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ubuntu.ucr.ac.cr/ubuntu/	arch:arm64 arch:i386 arch:amd64
-http://ubuntu.grad.hr/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://cz.archive.ubuntu.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ftp.linux.cz/pub/linux/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://ftp.sh.cvut.cz/ubuntu/	arch:arm64 arch:i386 arch:amd64
@@ -135,7 +135,7 @@ https://mirror.clientvps.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.fi.ossplanet.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.geekonweb.fr/ubuntu/	arch:i386 arch:amd64
 https://mirror.ubuntu.ikoula.com/	arch:arm64 arch:i386 arch:amd64
-https://ubuntu.lafibre.info/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ubuntu.univ-reims.fr/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://ubuntu.mirrors.ovh.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirror.plusserver.com/ubuntu/ubuntu/	arch:arm64 arch:i386 arch:amd64
@@ -144,7 +144,7 @@ https://mirror.cosmiclinux.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.its-tps.fr/ubuntu/	arch:i386 arch:amd64
 https://mirror.johnnybegood.fr/ubuntu/	arch:i386 arch:amd64
 http://mirrors.ircam.fr/pub/ubuntu/archive/	arch:arm64 arch:i386 arch:amd64
-http://ubuntu.univ-nantes.fr/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
+http://ubuntu.uni-klu.ac.at/ubuntu/	arch:amd64
 https://www-ftp.lip6.fr/pub/linux/distributions/Ubuntu/archive/	arch:arm64 arch:i386 arch:amd64
 https://ftp.u-picardie.fr/mirror/ubuntu/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://distrib-coffee.ipsl.jussieu.fr/pub/linux/ubuntu/	arch:arm64 arch:i386 arch:amd64
@@ -211,12 +211,12 @@ http://mirror.cse.iitk.ac.in/ubuntu/	arch:i386 arch:amd64
 https://mirror.nitc.ac.in/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirrors.nxtgen.com/ubuntu-mirror/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ftp.iitm.ac.in/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
-https://cdn.repo.cloudeka.id/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://cdn.ubuntu.repo.cloudeka.id/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://cdn.ubuntu.repo.cloudeka.id/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mr.heru.id/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://linux.domainesia.com/ubuntu/ubuntu-archive/	arch:arm64 arch:i386 arch:amd64
 https://mirror.amscloud.co.id/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://mirror.herza.id/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.nevacloud.com/ubuntu/ubuntu-archive/	arch:arm64 arch:i386 arch:amd64
 https://mirror.jagoanhosting.id/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://buaya.klas.or.id/ubuntu/	arch:amd64
@@ -239,7 +239,7 @@ https://ir.archive.ubuntu.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://ubuntu.mobinhost.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://ubuntu.pishgaman.net/ubuntu/	arch:i386 arch:amd64
 https://mirror.arvancloud.ir/archived/	arch:i386 arch:ppc64el arch:s390x arch:arm64 arch:armhf arch:amd64
-https://mirror.arvancloud.ir/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://mirror.arvancloud.ir/ubuntu/	arch:i386 arch:amd64
 https://mirror.famaserver.com/archive/	arch:arm64 arch:i386 arch:amd64
 https://mirror.rasanegar.com/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
 https://repo.linuxmirrors.ir/ubuntu/	arch:arm64 arch:i386 arch:amd64
@@ -256,15 +256,15 @@ http://mirror.il-rh.kamatera.com/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch
 http://mirror.il-ta.kamatera.com/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
 http://mirror.il.kamatera.com/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
 http://rep-ubuntu-il.upress.io/ubuntu/	arch:i386 arch:amd64
-https://ubuntu.mirror.garr.it/ubuntu/	arch:arm64 arch:i386 arch:amd64
+http://ubuntu.mirror.gnc.am/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://it1.mirror.vhosting-it.com/ubuntu/	arch:amd64
 https://it2.mirror.vhosting-it.com/ubuntu/	arch:amd64
 http://giano.com.dist.unige.it/ubuntu/	arch:i386 arch:amd64
 https://ftp.udx.icscoe.jp/Linux/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.hashy0917.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://mirror.hashy0917.net/ubuntu-ports/	arch:s390x arch:armhf arch:ppc64el arch:arm64
+https://mirror.hashy0917.net/ubuntu-ports/	arch:arm64 arch:riscv64 arch:s390x arch:ppc64el arch:armhf
 https://mirror.kairun.jp/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://mirror.lc/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://mirror.limda.net/ubuntu-archive/	arch:arm64 arch:i386 arch:amd64
 http://archive.g4t1.pro/ubuntu/	arch:i386 arch:amd64
 http://ftp.tsukuba.wide.ad.jp/Linux/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://linux.yz.yamagata-u.ac.jp/ubuntu/	arch:arm64 arch:i386 arch:amd64
@@ -289,7 +289,7 @@ https://mirror.techlabs.co.kr/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror5.krfoss.org/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror6.krfoss.org/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirrors.krfoss.org/ubuntu-ports/	arch:arm64 arch:riscv64 arch:s390x arch:ppc64el arch:armhf
-https://mirror.eliv.digital/ubuntu/	arch:i386 arch:amd64
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.yuki.net.uk/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.yuki.net.uk/ubuntu-ports/	arch:arm64 arch:riscv64 arch:s390x arch:ppc64el arch:armhf
 https://mirror.kakao.com/ubuntu/	arch:amd64
@@ -298,7 +298,7 @@ https://mirror.zzunipark.com/ubuntu-ports/	arch:arm64 arch:riscv64 arch:s390x ar
 https://ftp.lanet.kr/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.elice.io/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.wonchan.net/ubuntu/	arch:i386 arch:amd64
-https://repo.morgan.kr/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mir.linux.kg/ubuntu/	arch:i386 arch:amd64
 https://ftp.linux.edu.lv/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirror.veesp.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
@@ -319,11 +319,10 @@ https://ubuntu.mirror.thegigabit.com/ubuntu/	arch:arm64 arch:amd64
 https://ubuntu.tuxuri.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirror.as43289.net/ubuntu/	arch:i386 arch:amd64 arch:arm64
 https://mirror.ihost.md/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://mirror.hosthink.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.marwan.ma/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.mm-ix.net/ubuntu/	arch:amd64
-http://download.nust.na/pub/ubuntu/ubuntu/
-http://ubuntu.mirror.true.nl/ubuntu/	arch:arm64 arch:i386 arch:amd64
+http://ubuntu.mirror.gnc.am/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://nl.archive.ubuntu.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ftp.nluug.nl/os/Linux/distr/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ftp.snt.utwente.nl/pub/os/linux/ubuntu/	arch:arm64 arch:i386 arch:amd64
@@ -342,7 +341,7 @@ https://nl.mirrors.clouvider.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://ubuntu.mirror.intermax.nl/	arch:arm64 arch:i386 arch:amd64
 https://ubuntu.mirror.wearetriple.com/archive/	arch:arm64 arch:i386 arch:amd64
 http://mirror.transip.net/ubuntu/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://mirrors.as215248.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://nl3.archive.ubuntu.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ftp.tudelft.nl/archive.ubuntu.com/	arch:arm64 arch:i386 arch:amd64
 https://mirror.digitalrepository.eu/ubuntu/
@@ -369,8 +368,8 @@ http://ubuntu.man.lodz.pl/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ftp.agh.edu.pl/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.leitecastro.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirrors.up.pt/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
-http://ubuntu.dcc.fc.up.pt/
-http://archive.ubuntumirror.dei.uc.pt/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
+http://ftp.dei.uc.pt/pub/linux/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
 http://ftp.dei.uc.pt/pub/linux/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
 http://ftp.rnl.tecnico.ulisboa.pt/pub/ubuntu/archive/	arch:arm64 arch:i386 arch:amd64
 http://glua.ua.pt/pub/ubuntu/	arch:arm64 arch:i386 arch:amd64
@@ -382,7 +381,7 @@ https://mirror.eu.4psacloud.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirrors.nav.ro/ubuntu/	arch:i386 arch:amd64
 https://mirrors.nxthost.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.flo.c-f.ro/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://mirror.flokinet.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://is.mirror.flokinet.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirrors.chroot.ro/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirrors.hostico.ro/ubuntu/archive/	arch:arm64 arch:i386 arch:amd64
 http://mirrors.pidginhost.com/ubuntu/
@@ -391,19 +390,19 @@ https://mirror.truenetwork.ru/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.docker.ru/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.sprinthost.ru/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.team-host.ru/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://mirror.neftm.ru/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.timeweb.ru/ubuntu/	arch:amd64 arch:i386
 https://mirror.nevaedge.net/ubuntu/	arch:i386 arch:amd64
-http://mirror.yandex.ru/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://mirror.yer.az/ubuntu/archive/	arch:arm64 arch:i386 arch:amd64
 http://mirrors.powernet.com.ru/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirror.logol.ru/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://mirror.maeen.sa/apt-mirror/	arch:arm64 arch:i386 arch:amd64
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirror1.sox.rs/ubuntu/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror1.sox.rs/ubuntu/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ossmirror.mycloud.services/os/linux/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirror.sg.gs/ubuntu/
 https://mirror.freedif.org/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://mirror.sg/ubuntu/	arch:arm64 arch:amd64
+http://mirror.sg.gs/ubuntu/
 http://mirror.soonkeat.sg/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
 http://mirror.aktkn.sg/ubuntu/	arch:amd64 arch:i386
 http://mirror.kst.asia/ubuntu/	arch:arm64 arch:amd64
@@ -415,7 +414,7 @@ https://mirror.tuke.sk/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://tux.rainside.sk/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ftp.arnes.si/pub/mirrors/ubuntu/
 http://mirror.hostafrica.co.za/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
-https://ubuntu.mirror.net.za/	arch:arm64 arch:i386 arch:amd64
+http://ubuntu.mirror.gnc.am/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ubuntu.mirror.rain.co.za/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirror.raiolanetworks.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://ftp.udc.es/ubuntu/	arch:arm64 arch:i386 arch:amd64
@@ -453,7 +452,7 @@ https://mirror.ossplanet.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://ftp.tc.edu.tw/Linux/ubuntu/	arch:i386 arch:amd64 arch:arm64
 http://ftp.tku.edu.tw/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://ubuntu.cs.nctu.edu.tw/ubuntu/	arch:arm64 arch:i386 arch:amd64
-http://ftp.mirror.tw/pub/ubuntu/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://mirror.twds.com.tw/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
 http://mirror.aptus.co.tz/pub/ubuntuarchive/	arch:i386 arch:amd64
 https://mirror.kku.ac.th/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirrors.cloudforest.co.th/ubuntu/	arch:arm64 arch:i386 arch:amd64
@@ -473,7 +472,7 @@ https://mirror.ixirhost.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.verinomi.com/ubuntu/ubuntu-archive/	arch:arm64 arch:i386 arch:amd64
 https://mirror.veritescil.com.tr/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirror.kapteyan.com.tr/ubuntu/	arch:i386 arch:amd64
-https://mirror.rabisu.com/ubuntu/ubuntu-archive/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
+https://mirror.rabisu.com/mirrors/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirror.renu.ac.ug/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://ubuntu.ip-connect.vn.ua/	arch:arm64 arch:i386 arch:amd64
 http://ubuntu.volia.net/ubuntu-archive/	arch:arm64 arch:i386 arch:amd64
@@ -501,9 +500,9 @@ https://mirror.vinehost.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirrors.coreix.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirrors.gethosted.online/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirrors.melbourne.co.uk/ubuntu/	arch:arm64 arch:i386 arch:amd64
-http://archive.ubuntu.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
+http://aze.archive.ubuntu.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://dtw-mirror.rackgenius.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://mirror.enzu.com/ubuntu/	arch:i386 arch:amd64
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.pilotfiber.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.tzulo.com/ubuntu/	arch:i386 arch:amd64
 https://mirrors.iu13.net/ubuntu/	arch:arm64 arch:i386 arch:amd64 arch:armhf
@@ -558,7 +557,7 @@ https://mirror.dal.nexril.net/ubuntu/	arch:i386 arch:amd64
 http://mirror.math.ucdavis.edu/ubuntu/	arch:arm64 arch:riscv64 arch:s390x arch:i386 arch:ppc64el arch:amd64 arch:armhf
 http://mirror.metrocast.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.mrjester.net/ubuntu/archive/	arch:arm64 arch:i386 arch:amd64
-http://mirror.steadfastnet.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
+http://mirror.steadfastnet.com/ubuntu/
 https://mirror.team-cymru.com/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.team-cymru.org/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://mirror.uoregon.edu/ubuntu/	arch:arm64 arch:amd64
@@ -592,7 +591,7 @@ http://ftp.ussg.iu.edu/linux/ubuntu/	arch:arm64 arch:amd64
 http://mirror.vcu.edu/pub/gnu+linux/ubuntu/	arch:i386 arch:amd64
 https://ubuntu.repo.cure.edu.uy/ubuntu/	arch:arm64 arch:i386 arch:amd64
 http://repos.interior.edu.uy/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://repos.interior.edu.uy/ubuntu/	arch:i386 arch:amd64
+https://repos.interior.edu.uy/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://mirror.azvps.vn/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://ubuntu.vpsttt.com/ubuntu/	arch:i386 arch:amd64
 http://opensource.xtdv.net/ubuntu/	arch:arm64 arch:i386 arch:amd64
@@ -602,6 +601,6 @@ http://mirror.vietnix.vn/ubuntu/
 http://mirror.viettelcloud.vn/ubuntu/
 https://mirrors.bkns.vn/ubuntu/	arch:i386 arch:amd64
 https://mirrors.gofiber.vn/ubuntu/	arch:arm64 arch:i386 arch:amd64
-https://mirrors.tino.org/ubuntu/	arch:arm64 arch:i386 arch:amd64
+https://mirror.hostarts.dz/ubuntu/	arch:arm64 arch:i386 arch:amd64
 https://vn-mirrors.vhost.vn/ubuntu/	arch:i386 arch:amd64
 http://mirrors.nhanhoa.com/ubuntu/	arch:i386 arch:amd64
